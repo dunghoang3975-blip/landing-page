@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Web 1 trang – Mẫu landing page</title>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f3f6fa;--ink:#0b2239;--muted:#4d647a;--card:#ffffff;--line:#d3dde8;--accent:#1f4bff;--onaccent:#ffffff;--hl:#ffd84d;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0b1624;--ink:#eaf1f8;--muted:#9bb0c4;--card:#12243a;--line:#243a54;--accent:#6c8cff;--onaccent:#0b1624;--hl:#ffd84d}}
+:root[data-theme="dark"]{--bg:#0b1624;--ink:#eaf1f8;--muted:#9bb0c4;--card:#12243a;--line:#243a54;--accent:#6c8cff;--onaccent:#0b1624;--hl:#ffd84d}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Be Vietnam Pro",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.6}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+nav{display:flex;justify-content:space-between;align-items:center;padding:20px 0}
+nav b{font-weight:800;font-size:18px}
+a.btn{display:inline-block;background:var(--accent);color:var(--onaccent);text-decoration:none;font-weight:600;padding:12px 22px;border-radius:10px}
+a.btn:focus-visible{outline:3px solid var(--hl);outline-offset:3px}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;padding:48px 0 72px}
+h1{font-size:clamp(34px,5.4vw,58px);line-height:1.1;font-weight:800;margin:0 0 18px;letter-spacing:-.02em}
+h1 span{background:linear-gradient(transparent 62%,var(--hl) 62%)}
+.hero p{color:var(--muted);font-size:18px;max-width:46ch;margin:0 0 26px}
+.mock{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.bar{display:flex;gap:6px;padding:10px 12px;border-bottom:1px solid var(--line)}
+.bar i{width:10px;height:10px;border-radius:50%;background:var(--line)}
+.mock .in{padding:22px;display:grid;gap:12px}
+.mock .l{height:12px;border-radius:6px;background:var(--line)}
+.mock .l.t{height:26px;width:70%;background:var(--ink)}
+.mock .l.b{height:34px;width:38%;background:var(--accent);border-radius:8px;margin-top:6px}
+h2{font-size:28px;margin:0 0 24px;letter-spacing:-.01em}
+section{padding:40px 0;border-top:1px solid var(--line)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px}
+.card h3{margin:0 0 6px;font-size:18px}
+.card p{margin:0;color:var(--muted)}
+ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:16px;counter-reset:s}
+ol li{counter-increment:s;padding-top:14px;border-top:3px solid var(--accent)}
+ol li::before{content:"Bước " counter(s);display:block;font-weight:800;margin-bottom:4px}
+ol li span{color:var(--muted)}
+.price{font-size:40px;font-weight:800;margin:6px 0}
+.price small{font-size:16px;font-weight:400;color:var(--muted)}
+.cta{text-align:center;padding:56px 0 72px}
+footer{padding:20px 0 32px;color:var(--muted);font-size:14px;text-align:center}
+@media (max-width:760px){.hero,.grid,ol{grid-template-columns:1fr}.hero{padding-top:20px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav><b>Web1Trang</b><a class="btn" href="#lienhe">Nhận báo giá</a></nav>
+
+<header class="hero">
+<div>
+<h1>Trang web 1 trang, <span>xong trong 3 ngày</span></h1>
+<p>Giới thiệu dịch vụ hoặc sản phẩm của bạn trên một trang gọn gàng, đẹp trên điện thoại, sẵn sàng để khách hàng liên hệ.</p>
+<a class="btn" href="#lienhe">Bắt đầu ngay</a>
+</div>
+<div class="mock" aria-hidden="true">
+<div class="bar"><i></i><i></i><i></i></div>
+<div class="in"><div class="l t"></div><div class="l"></div><div class="l" style="width:85%"></div><div class="l b"></div></div>
+</div>
+</header>
+
+<section>
+<h2>Bạn nhận được gì</h2>
+<div class="grid">
+<div class="card"><h3>Thiết kế riêng</h3><p>Màu sắc, chữ và bố cục theo thương hiệu của bạn, không dùng mẫu có sẵn.</p></div>
+<div class="card"><h3>Hiển thị tốt trên điện thoại</h3><p>Trang tự co giãn vừa màn hình điện thoại, máy tính bảng và máy tính.</p></div>
+<div class="card"><h3>Nút liên hệ rõ ràng</h3><p>Khách bấm một lần để gọi, nhắn Zalo hoặc gửi form.</p></div>
+</div>
+</section>
+
+<section>
+<h2>Quy trình làm việc</h2>
+<ol>
+<li><span>Bạn gửi nội dung và logo.</span></li>
+<li><span>Mình gửi bản thiết kế để bạn duyệt.</span></li>
+<li><span>Chỉnh sửa theo góp ý của bạn.</span></li>
+<li><span>Đưa trang lên mạng và bàn giao.</span></li>
+</ol>
+</section>
+
+<section>
+<h2>Giá</h2>
+<div class="card" style="max-width:420px">
+<h3>Landing page 1 trang</h3>
+<div class="price">1.500.000đ <small>/ trang</small></div>
+<p>Gồm thiết kế, chỉnh sửa 2 lần và hỗ trợ đưa lên mạng. Giá trên chỉ là ví dụ.</p>
+</div>
+</section>
+
+<section id="lienhe" class="cta">
+<h2>Sẵn sàng có trang web của riêng bạn?</h2>
+<a class="btn" href="#lienhe">Gửi yêu cầu</a>
+</section>
+
+<footer>Trang mẫu do Claude tạo. Nội dung và giá chỉ mang tính minh họa.</footer>
+</div>
+</body>
+</html>
